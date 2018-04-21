@@ -6,7 +6,7 @@ First of all you want to login. On the current moment we supports login with git
 
 If you already have an account please go to code battle page: http://battle.frontspot.co. And press to login with Github.
 
-
+![login](https://github.com/FrontSpot-Community/code-battle/blob/master/docs/images/login.png)
 
 Then you need to allow access for CodeBattle
 
